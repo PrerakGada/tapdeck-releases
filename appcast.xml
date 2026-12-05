@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle">
+  <channel>
+    <title>Tapdeck</title>
+    <link>https://tapdeck.prerakgada.in/</link>
+    <description>Tapdeck updates</description>
+    <language>en</language>
+    <item>
+      <title>Tapdeck 0.1.0 (beta)</title>
+      <pubDate>Sat, 05 Dec 2026 20:05:28 GMT</pubDate>
+      <sparkle:version>1</sparkle:version>
+      <sparkle:shortVersionString>0.1.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <sparkle:fullReleaseNotesLink>https://github.com/PrerakGada/tapdeck-releases/releases/tag/v0.1.0</sparkle:fullReleaseNotesLink>
+      <description><![CDATA[<h3>Highlights</h3>
+<ul><li><strong>First public beta (<code>v0.1.0</code>)</strong> of Tapdeck — a native Swift 6 programmable trackpad command deck for built-in MacBook trackpads and external Apple Magic Trackpads on Apple Silicon Macs running macOS 26 Tahoe or newer.</li><li><strong>Multi-finger gesture catalog</strong>: taps, clicks, Force Clicks, repeatable TipTaps, corner &amp; edge zone taps, swipes, click-swipes, pinches, rotations, and per-app rule scopes.</li><li><strong>Live Trackpad Visualizer &amp; Gesture Cheat Sheet</strong>: inspect 120 Hz touch contacts in real time and search active rules (<code>⌘K</code>) per frontmost app.</li><li><strong>Starter Packs &amp; BetterTouchTool import</strong>: apply conflict-free starter gesture packs or migrate <code>.bttpreset</code> trackpad profiles locally.</li><li><strong>Signed automatic updates</strong>: EdDSA-verified Sparkle 2 updates delivered quietly in the background, with full control in Settings › General.</li></ul>]]></description>
+      <enclosure url="https://github.com/PrerakGada/tapdeck-releases/releases/download/v0.1.0/Tapdeck-0.1.0.zip" length="5717446" type="application/octet-stream" sparkle:edSignature="tMLb1LDqhLuVvl0RR7LukrQc02icH4Nar0dUQcfRPzKqksfeMr7yyLmAWppjahY3qm+/hA0Ii678y4E2v5vCBQ=="/>
+    </item>
+  </channel>
+</rss>
