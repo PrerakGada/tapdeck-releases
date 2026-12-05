@@ -1,0 +1,19 @@
+{
+  "version": "0.1.0",
+  "build": "1",
+  "channel": "beta",
+  "prerelease": true,
+  "minimumSystemVersion": "26.0",
+  "bundleIdentifier": "com.engaze.tapdeck",
+  "productName": "Tapdeck",
+  "commandName": "tapdeck",
+  "releaseTag": "v0.1.0",
+  "releaseTitle": "Tapdeck 0.1.0 (beta)",
+  "releasesRepository": "PrerakGada/tapdeck-releases",
+  "homebrewVersion": "0.1.0",
+  "cask": "tapdeck",
+  "assets": {
+    "dmg": "Tapdeck-0.1.0.dmg",
+    "zip": "Tapdeck-0.1.0.zip"
+  }
+}
