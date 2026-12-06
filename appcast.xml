@@ -6,6 +6,19 @@
     <description>Tapdeck updates</description>
     <language>en</language>
     <item>
+      <title>Tapdeck 0.2.1 (beta)</title>
+      <pubDate>Sun, 06 Dec 2026 10:00:53 GMT</pubDate>
+      <sparkle:version>3</sparkle:version>
+      <sparkle:shortVersionString>0.2.1</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <sparkle:fullReleaseNotesLink>https://github.com/PrerakGada/tapdeck-releases/releases/tag/v0.2.1</sparkle:fullReleaseNotesLink>
+      <description><![CDATA[<h3>Tapdeck 0.2.1 (beta)</h3>
+<p>Makes missing, revoked, or stale macOS Accessibility permissions unmistakable everywhere in Tapdeck, so the app never looks "Active" when gestures cannot run.</p>
+<h3>Accessibility visibility</h3>
+<ul><li><strong>Menu bar</strong>: Shows a warning badge on the menu-bar icon, updates the tooltip to "Gestures off (Accessibility required)", and places direct <strong>Fix Accessibility Permission…</strong> and <strong>Open Accessibility Settings…</strong> actions at the top of the menu instead of showing "Tapdeck Active".</li><li><strong>Main window</strong>: Replaces the green Active pill with a clickable red <strong>Gestures Off · Accessibility Required</strong> pill, displays a full-width warning banner across every section with one-click <strong>Open Accessibility Settings</strong> and <strong>Re-check</strong> buttons, and marks the Settings sidebar entry.</li><li><strong>Permissions &amp; Setup</strong>: Explains how to fix a stale macOS grant after an update or reinstall (select Tapdeck in System Settings › Privacy &amp; Security › Accessibility, remove it with <code>−</code>, then add <code>/Applications/Tapdeck.app</code> again with <code>+</code>).</li><li><strong>Live revocation</strong>: Combines both <code>AXIsProcessTrusted()</code> and the live event-tap probe so revoking Accessibility while Tapdeck is running surfaces the warning immediately.</li></ul>]]></description>
+      <enclosure url="https://github.com/PrerakGada/tapdeck-releases/releases/download/v0.2.1/Tapdeck-0.2.1.zip" length="6812699" type="application/octet-stream" sparkle:edSignature="nkvhn9Jo+1qKlsACglEU7qzYB+Rz5tibclRx/4D3e4IWKYcqI4EzwddH0buYXW9wGw+AfFeSXslX5+4GtHC/Ag=="/>
+    </item>
+    <item>
       <title>Tapdeck 0.2.0 (beta)</title>
       <pubDate>Sun, 06 Dec 2026 05:49:56 GMT</pubDate>
       <sparkle:version>2</sparkle:version>
