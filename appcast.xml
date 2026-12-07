@@ -6,6 +6,19 @@
     <description>Tapdeck updates</description>
     <language>en</language>
     <item>
+      <title>Tapdeck 0.2.2 (beta)</title>
+      <pubDate>Mon, 07 Dec 2026 00:20:06 GMT</pubDate>
+      <sparkle:version>4</sparkle:version>
+      <sparkle:shortVersionString>0.2.2</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <sparkle:fullReleaseNotesLink>https://github.com/PrerakGada/tapdeck-releases/releases/tag/v0.2.2</sparkle:fullReleaseNotesLink>
+      <description><![CDATA[<h3>Tapdeck 0.2.2 (beta)</h3>
+<p>Fixes a critical live-input clock bug where touching the trackpad 1–5 seconds after pressing any key permanently stopped click and touch gestures from firing while Live Pad kept showing touches.</p>
+<h3>Fixes</h3>
+<ul><li><strong>Click &amp; gesture stall after keyboard input</strong>: <code>GestureRecognizer.recordKeypress</code> no longer uses historical keyboard-recency timestamps (<code>receiptUptime - keyIdleSeconds</code>) to calibrate <code>eventClockOffset</code>. Previously, pressing any key (such as opening Spotlight, switching apps, or typing) 1–5 seconds before touching the trackpad shifted <code>eventClockOffset</code> backward by several seconds, causing <code>ClickEvaluator</code> to reject every subsequent trackpad click as stale (&gt; 100 ms) and pushing typing cooldown into the future.</li><li><strong>Multitouch clock drift recovery</strong>: <code>TrackpadMonitor</code> now automatically recalibrates its multitouch-to-uptime clock offset whenever the two clocks drift apart (for example across DarkWake or display sleep without a full system sleep), and ignores sub-5 ms jitter when polling keyboard idle time.</li></ul>]]></description>
+      <enclosure url="https://github.com/PrerakGada/tapdeck-releases/releases/download/v0.2.2/Tapdeck-0.2.2.zip" length="6813160" type="application/octet-stream" sparkle:edSignature="tpPlX9IsqUpYhd9ieHhap+JrMVd7Z3Vs6vFoeY1BRgVZTe/XE1tDLcTG0nE+3TYX7cTVwvxBJwFhl7Tg94RyBA=="/>
+    </item>
+    <item>
       <title>Tapdeck 0.2.1 (beta)</title>
       <pubDate>Sun, 06 Dec 2026 10:00:53 GMT</pubDate>
       <sparkle:version>3</sparkle:version>
